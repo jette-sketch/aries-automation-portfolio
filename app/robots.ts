@@ -1,0 +1,7 @@
+import type { MetadataRoute } from 'next';
+
+import { robotsConfig } from '@/data/seo.mjs';
+
+export default function robots(): MetadataRoute.Robots {
+  return robotsConfig();
+}
